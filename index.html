@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memorama</title>
+  <script type="module" crossorigin src="./assets/index-_C6UAKMi.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B4UVy6-K.css">
+</head>
+<body>
+  <main class="app">
+    <h1>🧠 Memorama</h1>
+
+    <section class="controles">
+      <label>
+        Dificultad:
+        <select id="dificultad">
+          <option value="6">Fácil (12 cartas)</option>
+          <option value="8" selected>Normal (16 cartas)</option>
+          <option value="10">Difícil (20 cartas)</option>
+        </select>
+      </label>
+      <button id="reiniciar">Nuevo juego</button>
+    </section>
+
+    <section class="marcador">
+      <span>Movimientos: <strong id="movimientos">0</strong></span>
+      <span>Parejas: <strong id="parejas">0</strong></span>
+      <span>Tiempo: <strong id="tiempo">0:00</strong></span>
+    </section>
+
+    <section id="tablero" class="tablero"></section>
+
+    <div id="mensaje" class="mensaje oculto">
+      <div class="mensaje-caja">
+        <h2>¡Ganaste! 🎉</h2>
+        <p id="resumen"></p>
+        <button id="jugar-otra">Jugar otra vez</button>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
